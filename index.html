@@ -49,7 +49,6 @@ header{display:flex;align-items:center;gap:10px;min-height:44px}
 .lista button{min-height:58px;border-radius:16px;border:2px solid #7fb3e8;background:#fff;font-size:18px;font-weight:700;padding:12px 16px;text-align:left;cursor:pointer}
 #fim{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
 #fim .grande{font-size:min(22dvh,150px)}
-#avisar{min-height:72px;border-radius:22px;border:3px solid #2e9e5b;background:#2e9e5b;color:#fff;font-size:24px;font-weight:800;padding:16px 28px;cursor:pointer}
 @media (max-height:560px){#emoji{font-size:18dvh}.opcao{min-height:52px}}
 </style></head><body>
 <div id="app"></div>
@@ -160,11 +159,10 @@ function fimMemoria(){
   <button class="iconbtn" id="aplicador">⚙️</button></header>
   <div id="fim"><div class="grande">🎉</div>
   <div id="balao">Terminou! Achou ${memAchados} de ${memVistos.length}${memErros?` · ${memErros} toque(s) errado(s)`:''}.</div>
-  <button id="avisar">Clique para avisar o coordenador</button></div>
+  </div>
   <div id="nav"><button class="navbtn" id="denovo">🔀 Fazer de novo</button>
   <button class="navbtn" id="conj">Conjuntos</button></div>`;
   document.getElementById('aplicador').onclick=abrirPainel;
-  document.getElementById('avisar').onclick=e=>{e.target.textContent='Coordenador avisado ✓';e.target.disabled=true};
   document.getElementById('denovo').onclick=comecar;
   document.getElementById('conj').onclick=()=>{location.hash=treino.slug};
   atualizarRegistro();
@@ -257,11 +255,10 @@ function fim(){
   <button class="iconbtn" id="aplicador">⚙️</button></header>
   <div id="fim"><div class="grande">🎉</div>
   <div id="balao">Terminou! Acertos de primeira: ${acertos} de ${ordem.length}.</div>
-  <button id="avisar">Clique para avisar o coordenador</button></div>
+  </div>
   <div id="nav"><button class="navbtn" id="denovo">🔀 Fazer de novo</button>
   <button class="navbtn" id="conj">Conjuntos</button></div>`;
   document.getElementById('aplicador').onclick=abrirPainel;
-  document.getElementById('avisar').onclick=e=>{e.target.textContent='Coordenador avisado ✓';e.target.disabled=true};
   document.getElementById('denovo').onclick=comecar;
   document.getElementById('conj').onclick=()=>{location.hash=treino.slug};
   atualizarRegistro();
